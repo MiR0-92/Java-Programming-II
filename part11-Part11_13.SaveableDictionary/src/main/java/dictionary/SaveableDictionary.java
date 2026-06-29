@@ -95,6 +95,7 @@ public class SaveableDictionary {
         } catch (Exception e) {
             System.out.println("Could not save the file.");
             e.printStackTrace();
+            return false;
         }
 
         return true;
