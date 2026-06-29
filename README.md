@@ -1,2 +1,2 @@
-# Java Programming II
+# mooc-java-programming-ii
 Advanced Programming tasks
